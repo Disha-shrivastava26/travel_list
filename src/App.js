@@ -25,6 +25,8 @@ function Form() {
 
   function handleSubmit(e) {
     e.preventDefault();
+
+    if (!description) return;
     const newItems = { description, quantity, packed: false, id: Date.now() };
     console.log(newItems);
 
