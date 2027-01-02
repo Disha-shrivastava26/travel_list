@@ -14,57 +14,41 @@ Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 The page will reload when you make changes.\
 You may also see any lint errors in the console.
 
-### `npm test`
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+🛠️ What I Built
 
-### `npm run build`
+Completed a Travel Packing List application using React.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Created reusable components: Logo, Form, Packing List and Stats.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+📚 What I Learned
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+1. Managing state using useState.
 
-### `npm run eject`
+2. Updating state with setter functions.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+3. Parent-to-child communication using props.
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+4. Child-to-parent communication using callback functions.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+5. Dynamically adding, editing and deleting array elements.
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Controlled components and event handling.
 
-## Learn More
+6. Derived state for sorting and clearing lists.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+7. Organising applications using modular components.
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+🐛 What Broke
 
-### Code Splitting
+Initially struggled with event handler invocation and callback functions.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Confused between passing a function reference and immediately calling a function.
 
-### Analyzing the Bundle Size
+🔧 How I Fixed It
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+Understood the difference between onClick={handleEvent} and onClick={() => handleEvent()}.
 
-### Making a Progressive Web App
+Learned when to pass a function directly and when to use a callback.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+💡 Key Takeaway: React is not just about creating components. It's about understanding how data flows, how state changes and how components communicate.
